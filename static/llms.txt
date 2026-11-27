@@ -16,8 +16,8 @@ Focus: enterprise AI strategy, AI governance and reliability, and taking AI from
 
 ## Talks
 - [Proving AI ROI to a CFO](https://preritahuja.com/proving-ai-roi-to-a-cfo/): solo keynote, AI in Financial Services Europe, London, September 2026
+- AI in Financial Services: Deep Dive, London (November 2026): solo session and keynote panel
 - Agentic AI & Automation in Finance Summit, Stockholm (September 2026); AI in Capital Markets Summit, London (June 2026); Data Management Summit, London (March 2026)
-- Upcoming: AI in Financial Services: Deep Dive, London (25 November 2026)
 
 ## Topics
 - [Chief AI Officer](https://preritahuja.com/chief-ai-officer/)
